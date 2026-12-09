@@ -1,0 +1,780 @@
+ !  #  "([SUBLEQ BOOT COMPILER].bcal  .D".+  .| 1$$4 $7&$v!$d  @% C %F% I %L  O% R$ U %X!%[#$('$v  ||%g  j% m |p"ds"nv%%(
+0____5____10___5____20___5____30___5____40___5____50___5____60___5____70___5____80___5____90___5____100__5____110__5____
+................................ !"#$%&'()*+,-..0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwx
+
+================================================================================
+
+124| 0/Z 0/Z 127/next
+127| 2/const-1 2/const-1 131/next 1/
+131| 130/ 2/const-1 134/next
+134| 1/const1 1/const1 137/next
+137| 2/const-1 1/const1 140/next
+140| 16/HERE 16/HERE 143/next
+143| 100/oldA 0/Z 146/next
+146| 0/ 16/HERE 149/next
+149| 0/Z 0/Z 152/next
+152| 17/POS 17/POS 155/next
+155| 46/oldB 0/Z 158/next
+158| 0/ 17/POS 161/next
+161| 0/Z 0/Z 164/next
+164| 2/const-1 17/POS 167/next
+167| 0/Z 0/Z 209/
+170| 0/retaddr # Return address stored here
+171| 186/readloc 186/readloc 174/next
+174| 17/POS 0/Z 177/next
+177| 0/Z 186/readloc 180/next
+180| 0/Z 0/Z 183/next
+183| 18/LAST 18/LAST 186/next
+186| 0/readloc 0/Z 189/next
+189| 0/Z 18/LAST 192/next
+192| 0/Z 0/Z 195/next
+195| 2/const-1 17/POS 198/next
+198| 206/ret 206/ret 201/next
+201| 170/retaddr 206/ret 204/next
+204| 170/retaddr 170/retaddr 0/ret
+207| 0/HERE_BAK 0/POS_BAK
+209| 16/HERE 207/HERE_BAK 212/next
+212| 17/POS 208/POS_BAK 215/next
+215| 0/Z 0/Z 300/
+218| ///// /////  ///// /////  ///// /////  ///// /////
+248| ///// /////  ///// /////  ///// /////
+288| 46/10/66/
+291| 59/217/9/
+294| 44/283//
+297| ///
+300| 303/retaddr 170/171/nextchar 304/next
+304| 288/const46 18/LAST 300/loop
+307| 1/const1 18/LAST 325/increment
+310| 289/const10 18/LAST 300/loop
+313| 1/const1 18/LAST 331/newlabel
+316| 1/const1 18/LAST 377/comment
+319| 290/const66 18/LAST 300/loop
+322| 0/Z 0/Z 390/exit
+325| 2/const-1 16/HERE 328/next
+328| 0/Z 0/Z 300/loop
+331| 334/retaddr 170/171/nextchar 335/next
+335| 291/const59 18/LAST 300/loop
+338| 18/LAST 0/Z 341/next
+341| 292/const217 0/Z 344/next
+344| 368/labelpos 368/labelpos 347/next
+347| 369/labelpos 369/labelpos 350/next
+350| 372/labelpos 372/labelpos 353/next
+353| 0/Z 368/labelpos 356/next
+356| 0/Z 369/labelpos 359/next
+359| 0/Z 372/labelpos 362/next
+362| 0/Z 0/Z 365/next
+365| 16/HERE 0/Z 368/next
+368| 0/labelpos 0/labelpos 371/next
+371| 0/Z 0/labelpos 374/next
+374| 0/Z 0/Z 300/loop
+377| 380/retaddr 170/171/nextchar 381/next
+381| 293/const9 18/LAST 377/comment
+384| 1/const1 18/LAST 300/loop
+387| 0/Z 0/Z 377/comment
+390| 16/HERE 16/HERE 393/next
+393| 17/POS 17/POS 396/next
+396| 207/HERE_BAK 16/HERE 399/next
+399| 208/POS_BAK 17/POS 402/next
+402| 405/V 405/V 406/next 0/
+406| 409/retaddr 170/171/nextchar 410/next
+410| 294/const44 18/LAST 402/clear
+413| 1/const1 18/LAST 437/negate
+416| 1/const1 18/LAST 456/addhere
+419| 1/const1 18/LAST 465/increment
+422| 289/const10 18/LAST 504/digit
+425| 1/const1 18/LAST 534/newlabel
+428| 1/const1 18/LAST 541/comment
+431| 290/const66 18/LAST 554/addlabel
+434| 0/Z 0/Z 578/exit
+437| 405/V 0/Z 440/next
+440| 443/TMP 443/TMP 444/next 0/
+444| 0/Z 443/TMP 447/next
+447| 405/V 405/V 450/next
+450| 443/TMP 405/V 453/next
+453| 0/Z 0/Z 406/loop
+456| 16/HERE 0/Z 459/next
+459| 0/Z 405/V 462/next
+462| 0/Z 0/Z 406/loop
+465| 492/herepos 492/herepos 468/next
+486| 493/herepos 493/herepos 471/next
+471| 496/herepos 496/herepos 474/next
+474| 16/HERE 0/Z 477/next
+477| 0/Z 492/herepos 480/next
+480| 0/Z 493/herepos 483/next
+483| 0/Z 496/herepos 486/next
+486| 0/Z 0/Z 489/next
+489| 405/V 0/Z 492/next
+492| 0/herepos 0/herepos 495/next
+495| 0/Z 0/herepos 498/next
+498| 2/const-1 16/HERE 501/next
+501| 0/Z 0/Z 402/clear
+504| 405/V 0/Z 507/next ; now Z = -v
+507| 0/Z 405/V 510/next ; now V = 2v
+510| 405/V 0/Z 513/next ; now Z = -3v
+513| 0/Z 405/V 516/next ; now V = 5v
+516| 0/Z 0/Z 519/next
+519| 405/V 0/Z 522/next
+522| 18/LAST 0/Z 525/next
+525| 293/const9 0/Z 528/next
+528| 0/Z 405/V 531/next
+531| 0/Z 0/Z 406/loop
+534| 537/retaddr 170/171/nextchar 538/next
+538| 0/Z 0/Z 402/clear
+541| 544/retaddr 170/171/nextchar 545/next
+545| 293/const9 18/LAST 541/comment
+548| 1/const1 18/LAST 402/clear
+551| 0/Z 0/Z 541/comment
+554| 18/LAST 0/Z 557/next
+557| 295/const283 0/Z 560/next
+560| 569/labelpos 569/labelpos 563/next
+563| 0/Z 569/labelpos 566/next
+566| 0/Z 0/Z 569/next
+569| 0/labelpos 0/Z 572/next
+572| 0/Z 405/V 575/next
+575| 0/Z 0/Z 406/loop
+578| 207/HERE_BAK 583/jump 581/next
+581| 0/Z 0/Z 0/jump
+
+~
+
+0/Z 0/Z E/
+
+:S
+//////// //////// //////// ////////
+//////// //////// //////// ////////
+//////// //////// //////// ////////
+//////// //////// //////// ////////
+//////// //////// //////// ////////
+//////// //////// //////// ////////
+//////// //////// //////// ////////
+//////// //////// //////// ////////
+:R
+//////// //////// //////// ////////
+//////// //////// //////// ////////
+//////// //////// //////// ////////
+//////// //////// //////// ////////
+//////// //////// //////// ////////
+//////// //////// //////// ////////
+//////// //////// //////// ////////
+//////// //////// //////// ////////
+
+0/retaddr :@
+
+9./loadptr 8./loadptr 1./next
+4/R1 5./loadptr 1./next
+4/R1 4/R1 1./next
+0/loadptr 4/R1 1./next
+
+8./ret 7./ret 1./next
+1-@/retaddr 4./ret 1./next
+1-@/retaddr 1-@/retaddr 0/ret
+
+
+0/retaddr :>
+
+3/TMP 3/TMP 1./next
+4/R1 3/TMP 1./next
+
+12./storeptr1 11./storeptr1 1./next
+16./storeptr2 15./storeptr2 1./next
+5/R2 5./storeptr1 1./next
+5/R2 9./storeptr2 1./next
+0/storeptr1 3/TMP 1./next
+3/TMP 0/Z 1./next
+0/Z 0/storeptr2 1./next
+0/Z 0/Z 1./next
+
+8./ret 7./ret 1./next
+1->/retaddr 4./ret 1./next
+1->/retaddr 1->/retaddr 0/ret
+
+
+:B
+
+5/R2 5/R2 1./next
+20/RP 5/R2 1./next
+4/R1 4/R1 1./next
+24/I 4/R1 1./next
+3./ 1->/ >/ 1./ ; indirect_store mem[-R2] := -R1
+
+2/const-1 20/RP 1./next
+
+24/I 24/I 1./next
+10/LR 24/I 1./next
+10/LR 10/LR N/next
+
+:N
+
+4/R1 4/R1 1./next
+24/I 4/R1 1./next
+3./ 1-@/ @/ 1./next ; R1 := -mem[I]
+2/const-1 24/I 1./next ; I++
+4/R1 4./jmpaddr 1./next
+2./jmpaddr 1./jmpaddr 0/jmpaddr ; goto -R1
+
+
+69/E 88/X 73/I 84/T 4/LEN 0/not_immediate 0/LINK :e
+
+24/I 24/I 1./next
+1/const1 20/RP 1./next
+
+4/R1 4/R1 1./next
+20/RP 4/R1 1./next
+3./ 1-@/ @/ 1./ ; indirect_load R1 := -mem[-R1]
+4/R1 24/I 1./next
+
+0/Z 0/Z N/next
+
+62/> 65/A 2/LEN 0/not_immediate e/LINK :X
+
+21/A 21/A 1./next
+1/const1 19/SP 1./next
+
+4/R1 4/R1 1./next
+19/SP 4/R1 1./next
+3./ 1-@/ @/ 1./ ; indirect_load R1 := -mem[-R1]
+4/R1 21/A 1./next
+ 
+0/Z 0/Z N/next
+
+82/R 62/> 65/A 3/LEN 0/not_immediate X/LINK :Y
+
+21/A 21/A 1./next
+1/const1 20/RP 1./next
+
+4/R1 4/R1 1./next
+20/RP 4/R1 1./next
+3./ 1-@/ @/ 1./ ; indirect_load R1 := -mem[-R1]
+4/R1 21/A 1./next
+
+0/Z 0/Z N/next
+
+65/A 62/> 2/LEN 0/not_immediate Y/LINK :x
+
+5/R2 5/R2 1./next
+19/SP 5/R2 1./next
+4/R1 4/R1 1./next
+21/A 4/R1 1./next
+3./ 1->/ >/ 1./ ; indirect_store mem[-R2] := -R1
+
+2/const-1 19/SP 1./next
+
+0/Z 0/Z N/next
+
+65/A 62/> 82/R 3/LEN 0/not_immediate x/LINK :y
+
+5/R2 5/R2 1./next
+20/RP 5/R2 1./next
+4/R1 4/R1 1./next
+21/A 4/R1 1./next
+3./ 1->/ >/ 1./ ; indirect_store mem[-R2] := -R1
+
+2/const-1 20/RP 1./next
+
+0/Z 0/Z N/next
+
+76/L 68/D 65/A 3/LEN 0/not_immediate y/LINK :l
+
+21/A 21/A 1./next
+
+4/R1 4/R1 1./next
+24/I 4/R1 1./next
+3./ 1-@/ @/ 1./ ; indirect_load R1 := -mem[-R1]
+4/R1 21/A 1./next
+
+2/const-1 24/I 1./next
+
+0/Z 0/Z N/next
+
+71/G 84/T 48/0 66/B 4/LEN 0/not_immediate l/LINK :b
+
+4/R1 4/R1 1./next
+24/I 4/R1 1./next
+3./ 1-@/ @/ 1./ ; indirect_load R1 := -mem[-R1]
+2/const-1 24/I 1./next
+
+0/Z 21/A N/next ; exit if A <= 0
+
+24/I 24/I 1./next
+4/R1 24/I 1./next
+0/Z 0/Z N/next
+
+64/@ 65/A 2/LEN 0/not_immediate b/LINK :a
+
+4/R1 4/R1 1./next
+21/A 4/R1 1./next
+3./ 1-@/ @/ 1./ ; indirect_load R1 := -mem[-R1]
+21/A 21/A 1./next
+4/R1 21/A 1./next
+
+0/Z 0/Z N/next
+
+
+64/@ 1/LEN 0/not_immediate a/LINK :A
+
+3./ 10/LR B/begin 1./
+
+X/>A a/@A x/A> e/EXIT
+
+33/! 65/A 2/LEN 0/not_immediate A/LINK :z
+
+5/R2 5/R2 1./next
+22/B 5/R2 1./next
+4/R1 4/R1 1./next
+21/A 4/R1 1./next
+3./ 1->/ >/ 1./ ; indirect_store mem[-R2] := -R1
+
+0/Z 0/Z N/next
+
+33/! 1/LEN 0/not_immediate z/LINK :W
+
+3./ 10/LR B/begin 1./
+
+X/>A r/$ X/>A z/!A e/EXIT
+
+45/- 65/A 2/LEN 0/not_immediate W/LINK :m
+
+22/B 21/A 1./next
+
+0/Z 0/Z N/next
+
+36/$ 1/LEN 0/not_immediate m/link :r
+
+4/R1 4/R1 1./next
+21/A 4/R1 1./next
+5/R2 5/R2 1./next
+22/B 5/R2 1./next
+22/B 22/B 1./next
+4/R1 22/B 1./next
+4/R1 4/R1 1./next
+23/C 4/R1 1./next
+21/A 21/A 1./next
+4/R1 21/A 1./next
+23/C 23/C 1./next
+5/R2 23/C 1./next
+0/Z 0/Z N/next
+69/E 81/Q 48/0 3/LEN 0/not_immediate m/LINK :Z
+0/Z 21/A 4./jmp
+21/A 21/A N/next
+2/const-1 21/A 4./jmp
+0/Z 0/Z N/next
+21/A 21/A N/next
+68/D 69/E 67/C 65/A 4/LEN 0/not_immediate Z/LINK :d
+1/const1 21/A 1./jmp
+0/Z 0/Z N/next
+73/I 78/N 67/C 65/A 4/LEN 0/not_immediate d/LINK :i
+2/const-1 21/A 1./jmp
+0/Z 0/Z N/next
+82/R 65/A 87/W 77/M 69/E 77/M 67/C 77/M 80/P 9/LEN 0/not_immediate i/LINK :C
+
+3./ 10/LR B/begin 1./
+
+b/GT0B 4./ ; if A > 0, jump over next 3 instrs
+  l/LDA 1/ e/EXIT
+r/$ x/A> a/@ 
+r/$ x/A> a/@
+m/-A Z/EQ0 b/GT0B 6./ ; if chars were equal, jump over next 5 instrs
+  ; Chars were different: clean stack, set A to 0 and exit
+  X/>A X/>A l/LDA 0/ e/EXIT
+X/>A i/INCA r/$ r/$ X/>A i/INCA r/$ r/$
+d/DECA b/GT0B 4C/start
+l/LDA 1/ e/EXIT
+
+71/G 69/E 84/T 45/- 67/C 72/H 65/A 82/R 8/LEN 0/not_immediate C/LINK :g
+
+3./ 10/LR B/begin 1./
+
+l/LDA 17/POS a/@ a/@ r/$
+l/LDA 17/POS r/$
+l/LDA 17/POS a/@ i/INCA z/!A r/$
+x/A> e/EXIT
+
+44/, 1/LEN 0/not_immediate g/LINK :w
+
+3./ 10/LR B/begin 1./
+
+l/LDA 16/HERE a/@ r/$
+X/>A z/!A
+l/LDA 16/HERE r/$
+l/LDA 16/HERE a/@ i/INCA z/!A
+
+e/EXIT
+
+45/- 1/LEN 0/not_immediate w/LINK :M
+
+3./ 10/LR B/begin 1./
+
+X/>A r/$ X/>A m/-A x/A> e/EXIT
+
+83/S 87/W 65/A 80/P 4/LEN 0/not_immediate M/LINK :s
+
+3./ 10/LR B/begin 1./
+
+X/>A r/$ X/>A r/$ r/$ x/A> r/$ x/A> e/EXIT
+
+68/D 85/U 80/P 3/LEN 0/not_immediate s/LINK :D
+
+3./ 10/LR B/begin 1./
+
+X/>A x/A> x/A> e/EXIT
+
+79/O 86/V 89/E 82/R 4/LEN 0/not_immediate D/LINK :O
+
+3./ 10/LR B/begin 1./
+
+X/>A r/$ X/>A x/A> r/$ r/$ x/A> r/$ x/A> e/EXIT
+
+82/R 69/E 65/A 68/D 45/- 87/W 79/O 82/R 68/D 9/LEN 0/not_immediate O/LINK :p
+
+3./ 10/LR B/begin 1./
+
+l/LDA 33/ x/A> g/GET-CHAR M/-
+X/>A b/GT0B 4p/start
+
+l/LDA 17/POS a/@ d/DECA x/A> i/INCA x/A>
+
+g/GET-CHAR l/LDA 32/ x/A> M/-
+X/>A b/GT0B 7-./loop
+
+l/LDA 17/POS a/@ x/A>
+s/SWAP M/-
+
+e/EXIT
+
+
+80/P 65/A 82/R 83/S 69/E 5/LEN 0/not_immediate p/LINK :P
+
+3./ 10/LR B/begin 1./
+
+X/>A y/A>R
+
+l/LDA 17/POS a/@ x/A> x/A>
+
+g/GET-CHAR Y/R>A y/A>R x/A> M/-
+X/>A Z/EQ0 Z/EQ0 b/GT0B 9-./loop
+
+l/LDA 17/POS a/@A d/DECA x/A>
+s/SWAP M/-
+
+Y/R>A
+
+e/EXIT
+
+62/> 82/R 2/LEN 0/not_immediate P/LINK :H
+
+3./ 10/LR B/begin 1./
+
+Y/R>A r/$
+X/>A y/A>R
+r/$ r/$ y/A>R
+
+e/EXIT
+
+82/R 62/> 2/LEN 0/not_immediate H/LINK :h
+
+3./ 10/LR B/begin 1./
+
+Y/R>A r/$
+Y/R>A x/A>
+r/$ r/$ y/A>R
+
+e/EXIT
+
+83/S 84/T 82/R 61/= 4/LEN 0/not_immediate h/LINK :c
+
+3./ 10/LR B/begin 1./
+
+X/>A r/$ X/>A r/$ X/>A r/$
+m/-A Z/EQ0 b/GT0B 6./
+  ; Not the same size: pop addr1 and return not equal
+  X/>A l/LDA 0/ x/A> e/EXIT
+X/>A r/$ r/$
+C/RAWMEMCMP x/A>
+e/EXIT
+
+70/F 73/I 78/N 68/D 45/- 87/W 79/O 82/R 68/D 9/LEN 0/not_immediate c/LINK :F
+
+3./ 10/LR B/begin 1./
+
+l/LDA 25/DICT a/@A
+
+y/A>R
+
+O/OVER O/OVER
+
+Y/R>A y/A>R x/A>
+
+l/LDA 3/ x/A> M/- D/DUP A/@ s/SWAP O/OVER M/- s/SWAP
+
+c/STR= X/>A Z/EQ0 b/GT0B 6./
+  ; This word matched: clean stack & pop from return stack then exit
+  X/>A X/>A Y/R>A x/A> e/EXIT
+
+l/LDA 1/ r/$ Y/R>A m/-A a/@A b/GT0B 7F/loop
+
+X/>A X/>A l/LDA 0/ x/A>
+
+e/EXIT
+
+69/E 88/X 69/E 67/C 45/- 65/A 6/LEN 0/not_immediate F/LINK :u
+
+21/A 0/Z 1./next
+0/Z 7./jmpaddr 1./next
+0/Z 0/Z 1./next
+2./jmpaddr 1./jmpaddr 0/jmpaddr
+
+69/E 88/X 69/E 67/C 85/U 84/T 69/E 7/LEN 0/not_immediate u/LINK :U
+
+3./ 10/LR B/begin 1./
+
+X/>A u/EXEC-A e/EXIT
+
+69/E 77/M 73/I 84/T 45/- 65/A 6/LEN 0/not_immediate U/LINK :q
+
+21/A 1-/ 1./next
+0/Z 0/Z N/next
+
+69/E 77/M 73/I 84/T 4/LEN 0/not_immediate q/LINK :Q
+
+3./ 10/LR B/begin 1./
+
+X/>A q/EMIT-A e/EXIT
+
+84/T 89/Y 80/P 69/E 4/LEN 0/not_immediate Q/LINK :T
+
+3./ 10/LR B/begin 1./
+
+X/>A b/GT0B 3./
+  X/>A e/EXIT
+r/$ X/>A i/INCA x/A> d/DECA a/@A q/EMIT-A
+r/$ r/$ d/DECA b/GT0B 11-./
+
+X/>A e/EXIT
+
+65/A 42/* 61/= 49/1 48/0 5/LEN 0/not_immediate T/LINK :^
+
+21/A 0/Z 1./next ; Z = -A0
+0/Z 21/A 1./next ; A = 2*A0
+21/A 0/Z 1./next ; Z = -3*A0
+0/Z 21/A 1./next ; A = 5*A0
+0/Z 0/Z 1./next
+21/A 0/Z 1./next ; Z = -5*A0
+0/Z 21/A 1./next ; A = 10*A0
+0/Z 0/Z N/next
+
+78/N 85/U 77/M 66/B 69/E 82/R 6/LEN 0/not_immediate ^/LINK :n
+
+3./ 10/LR B/begin 1./
+
+O/OVER A/@ l/LDA 45/- x/A> M/- X/>A Z/EQ0 Z/EQ0 b/GT0B 13./
+  ; Skip first character
+  l/LDA 1/ x/A> M/- s/SWAP l/LDA 1-/ x/A> M/- s/SWAP l/LDA 0/
+y/A>R
+
+l/LDA 0/ y/A>R
+
+:G
+D/DUP X/>A b/GT0B 17./
+  X/>A X/>A Y/R>A x/A>
+  Y/R>A b/GT0B 6./
+    ; Negate result
+    l/LDA 0/ x/A> s/SWAP M/-
+  l/LDA 1/ x/A> e/EXIT
+  ; l/LDA 1-/ x/A> U/EXECUTE
+
+O/OVER A/@ D/DUP l/LDA 47/ x/A> M/- X/>A b/GT0B 10./
+  ; Not a digit: fail
+  X/>A X/>A X/>A Y/R>A Y/R>A l/LDA 0/ x/A> e/EXIT
+D/DUP l/LDA 57/ x/A> M/- X/>A b/GT0B 16-./ ; Jump to fail code
+
+l/LDA 48/ x/A> M/- l/LDA 0/ x/A>
+Y/R>A ^/A*=10 x/A> M/- M/- X/>A y/A>R
+
+l/LDA 1/ x/A> M/- s/SWAP l/LDA 1-/ x/A> M/- s/SWAP
+
+l/LDA 1/ b/GT0B G/
+
+70/F 73/I 78/N 68/D 45/- 79/O 82/R 45/- 78/N 85/U 77/M 66/B 69/E 82/R 14/LEN 0/not_immediate n/LINK :f
+
+3./ 10/LR B/begin 1./
+
+O/OVER O/OVER F/FIND-WORD D/DUP X/>A Z/EQ0 b/GT0B 9./
+  s/SWAP X/>A s/SWAP X/>A l/LDA 0/ x/A> e/EXIT
+X/>A O/OVER O/OVER n/NUMBER X/>A Z/EQ0 b/GT0B 9./
+  s/SWAP X/>A s/SWAP X/>A l/LDA 1/ x/A> e/EXIT
+T/TYPE l/LDA 63/? q/EMIT-A l/LDA 10/ q/EMIT-A l/LDA 1-/ u/EXEC-A
+
+
+73/I 78/N 84/T 69/E 82/R 80/P 82/R 69/E 84/T 45/- 87/W 79/O 82/R 68/D 14/LEN 0/not_immediate f/LINK :j
+
+3./ 10/LR B/begin 1./
+
+f/FIND-OR-NUMBER X/>A b/GT0B 2./
+  U/EXECUTE
+e/EXIT
+
+67/C 79/O 77/M 80/P 73/I 76/L 69/E 45/- 87/W 79/O 82/R 68/D 12/LEN 0/not_immediate j/LINK :J
+
+3./ 10/LR B/begin 1./
+
+f/FIND-OR-NUMBER X/>A b/GT0B 14./
+  D/DUP l/LDA 2/ x/A> M/- A/@ X/>A b/GT0B 3./
+    ; Not immediate: compile
+    w/, e/EXIT
+  ; Immediate: execute
+  U/EXECUTE e/EXIT
+l/LDA l/LDA x/A> w/,
+w/,
+l/LDA x/A> x/A> w/,
+e/EXIT
+
+
+67/C 79/O 77/M 80/P 73/I 76/L 69/E 45/- 83/S 84/T 82/R 11/LEN 0/not_immediate J/LINK :I
+
+3./ 10/LR B/begin 1./
+
+D/DUP X/>A b/GT0B 4./
+  X/>A X/>A e/EXIT
+O/OVER A/@ w/,
+
+l/LDA 1/ x/A> M/- s/SWAP l/LDA 1-/ x/A> M/- s/SWAP
+
+l/LDA 1/ b/GT0B 4I/
+
+58/: 1/LEN 0/not_immediate I/LINK :k
+
+3./ 10/LR B/begin 1./
+
+p/READ-WORD s/SWAP O/OVER I/COMPILE-STR w/, ; Name & len
+l/LDA 0/ x/A> w/, ; Immediate flag
+l/LDA 25/DICT a/@A x/A> w/, ; Link
+
+l/LDA 25/DICT r/$ l/LDA 16/HERE a/@A z/!A ; Update dict
+
+l/LDA 16/HERE a/@A x/A> x/A>
+l/LDA 3-/ x/A> M/- w/,
+l/LDA 10/LR x/A> w/,
+l/LDA B/begin x/A> w/,
+l/LDA 4-/ x/A> M/- w/,
+
+l/LDA 26/STATE r/$ l/LDA 1/ z/!A ; STATE := 1
+
+e/EXIT
+
+59/semicolon 1/LEN 1/immediate k/LINK :K
+
+3./ 10/LR B/begin 1./
+
+l/LDA e/EXIT x/A> w/,
+
+l/LDA 26/STATE r/$ l/LDA 0/ z/!A ; STATE := 0
+
+e/EXIT
+
+:E
+; 3./ 1-/ 2./ [XX].
+3./ 1-/ 2./ 83/S
+3./ 1-/ 2./ 116/t
+3./ 1-/ 2./ 97/a
+3./ 1-/ 2./ 103/g
+3./ 1-/ 2./ 101/e
+3./ 1-/ 2./ 32/ 
+3./ 1-/ 2./ 49/1
+3./ 1-/ 2./ 46/.
+3./ 1-/ 2./ 46/.
+3./ 1-/ 2./ 46/.
+3./ 1-/ 2./ 10/
+
+19/SP 19/SP 2./next S-/const-S
+1-./ 19/SP 1./next
+20/RP 20/RP 2./next R-/const-R
+1-./ 20/RP 1./next 
+10/LR 10/LR 1./next
+25/DICT 25/DICT 2./next K-/const-startdict
+1-./ 25/DICT 1./next
+26/STATE 26/STATE 1./next
+
+3./ 10/LR B/begin 1./
+
+:t
+p/READ-WORD l/LDA 26/STATE a/@A b/GT0B 6./
+  j/INTERPRET-WORD l/LDA 1/ b/GT0B t/
+J/COMPILE-WORD l/LDA 1/ b/GT0B t/
+
+~
+
+: IMMEDIATE 1 25 @ 2 - ! ;
+: ( 41 PARSE >A >A ; IMMEDIATE
+: \ 10 PARSE >A >A ; IMMEDIATE
+
+\ Now we have ( ) comments and line comments.
+
+: CR 10 EMIT ;
+: ." 34 PARSE TYPE ;
+." Stage 2..." CR
+
+: HERE 16 @ ;
+: DICT 25 ;
+: STATE 26 ;
+: DROP >A ;
+
+: [ 0 STATE ! ; IMMEDIATE
+: ] 1 STATE ! ;
+: LITERAL
+  ( Inline the behaviour of LITERAL inside itself... )
+  LDA LDA A> ,
+  ,
+  LDA A> A> ,
+; IMMEDIATE
+
+: POSTPONE READ-WORD FIND-WORD , ; IMMEDIATE
+: ' READ-WORD FIND-WORD ;
+: ['] ' POSTPONE LITERAL ; IMMEDIATE
+
+( IF/THEN/ELSE words )
+: IF
+  ['] >A ,
+  ['] EQ0 ,
+  ['] GT0B ,
+  HERE 0 , \ Reference to be filled by ELSE/THEN
+; IMMEDIATE
+
+: THEN HERE SWAP ! ; IMMEDIATE
+
+: ELSE
+  ['] LDA ,
+  1 ,
+  ['] GT0B ,
+  HERE 0 , \ Reference to be filled by THEN
+  SWAP HERE SWAP !
+; IMMEDIATE
+
+( BEGIN/UNTIL/REPEAT/WHILE )
+: BEGIN HERE ; IMMEDIATE
+
+: UNTIL
+  ['] >A ,
+  ['] EQ0 ,
+  ['] GT0B ,
+  ,
+; IMMEDIATE
+
+: REPEAT
+  ['] LDA ,
+  1 ,
+  ['] GT0B ,
+  ,
+  HERE SWAP !
+; IMMEDIATE
+
+: WHILE
+  ['] >A ,
+  ['] EQ0 ,
+  ['] GT0B ,
+  ,
+  HERE SWAP 0 ,
+; IMMEDIATE
+
+: QUIT -1 EXECUTE ;
+
+QUIT
